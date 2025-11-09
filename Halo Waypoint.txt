@@ -1,0 +1,4 @@
+halowaypoint.com
+*.halowaypoint.com
+*.playfabapi.com
+vortex.data.microsoft.com
